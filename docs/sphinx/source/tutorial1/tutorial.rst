@@ -97,21 +97,19 @@ slab geometries.
 
     Each LAMMPS command is accompanied by extensive online |lammpsdocs|
     that lists and discusses the different options for that command.
-    Most LAMMPS commands also have default settings that are applied if no
-    value is explicitly specified. The defaults for each com-
-    mand are listed at the bottom of its documentation page.
-    From the LAMMPS--GUI editor buffer, you can access the documentation by  
-    right-clicking on a line containing a command (e.g., ``units lj``)  
-    and selecting ``View Documentation for `units'``.  This action  
-    should prompt your web browser to open the corresponding URL for the  
+
+    From the LAMMPS--GUI editor buffer, you can access the documentation by
+    right-clicking on a line containing a command (e.g., ``units lj``)
+    and selecting ``View Documentation for `units'``.  This action
+    should prompt your web browser to open the corresponding URL for the
     online manual.
 
 .. admonition:: Note
     :class: non-title-info
     
-    Most LAMMPS commands have default settings that are applied if no value
-    is explicitly specified.  The defaults for each command are listed at the
-    bottom of its documentation page.
+    Most LAMMPS commands also have default settings that are applied if no
+    value is explicitly specified. The defaults for each command
+    are listed at the bottom of its documentation page.
 
 .. |lammpsdocs| raw:: html
 
@@ -168,7 +166,7 @@ Each created atom in LAMMPS is automatically
 assigned a unique atom ID, which serves as a numerical
 identifier to distinguish individual atoms throughout the
 simulation. Atom IDs by default have the range from 1 to
-the total number of atoms, but this is not enforced.Deleting atoms, for example,
+the total number of atoms, but this is not enforced. Deleting atoms, for example,
 causes *holes* in the list of atom IDs.
 
 .. admonition:: Note
