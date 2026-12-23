@@ -76,11 +76,11 @@ and |parameter-ethanol|.
 
 .. |topology-ethanol| raw:: html
 
-   <a href="../../../../../lammpstutorials-inputs/level3/free-energy-calculation/Exercises/MoleculeAdsorption/init.data" target="_blank">topology files</a>
+   <a href="https://raw.githubusercontent.com/lammpstutorials/lammpstutorials-inputs/refs/heads/main/tutorial7/Exercises/MoleculeAdsorption/init.data" target="_blank">topology files</a>
 
 .. |parameter-ethanol| raw:: html
 
-   <a href="../../../../../lammpstutorials-inputs/level3/free-energy-calculation/Exercises/MoleculeAdsorption/PARM.lammps" target="_blank">parameter file</a>
+   <a href="https://raw.githubusercontent.com/lammpstutorials/lammpstutorials-inputs/refs/heads/main/tutorial7/Exercises/MoleculeAdsorption/PARM.lammps" target="_blank">parameter file</a>
 
 Use the following lines for starting the *input.lammps*:
 
