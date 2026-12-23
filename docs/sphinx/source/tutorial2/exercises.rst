@@ -34,15 +34,15 @@ and this |parm_flying_cube| file.
 
 .. |input_flying_cube| raw:: html
 
-    <a href="../../../../../lammpstutorials-inputs/level1/breaking-a-carbon-nanotube/exercises/flying-ice-cube/input.lammps" target="_blank">input</a>
+    <a href="https://raw.githubusercontent.com/lammpstutorials/lammpstutorials-inputs/refs/heads/main/tutorial2/exercises/flying-ice-cube/input.lammps" target="_blank">input</a>
 
 .. |data_flying_cube| raw:: html
 
-    <a href="../../../../../lammpstutorials-inputs/level1/breaking-a-carbon-nanotube/exercises/flying-ice-cube/cnt_molecular.data" target="_blank">data</a>
+    <a href="https://raw.githubusercontent.com/lammpstutorials/lammpstutorials-inputs/refs/heads/main/tutorial2/exercises/flying-ice-cube/cnt_molecular.data" target="_blank">data</a>
 
 .. |parm_flying_cube| raw:: html
 
-    <a href="../../../../../lammpstutorials-inputs/level1/breaking-a-carbon-nanotube/exercises/flying-ice-cube/parm.lammps" target="_blank">parameter</a>
+    <a href="https://raw.githubusercontent.com/lammpstutorials/lammpstutorials-inputs/refs/heads/main/tutorial2/exercises/flying-ice-cube/parm.lammps" target="_blank">parameter</a>
 
 When you run this simulation using LAMMPS, you should see that the temperature is
 very close to :math:`300\,\text{K}`, as expected.

@@ -36,7 +36,7 @@ mass 15.9994, and the atom of type 6 is a carbon of mass 12.011.
 
 .. |CO2-template| raw:: html
 
-    <a href="../../../../../lammpstutorials-inputs/level3/water-adsorption-in-silica/Exercises/MixtureH2OCO2/CO2.mol" target="_blank">CO2 template</a>
+    <a href="https://raw.githubusercontent.com/lammpstutorials/lammpstutorials-inputs/refs/heads/main/tutorial6/Exercises/MixtureH2OCO2/CO2.mol" target="_blank">CO2 template</a>
 
 Adsorb water in ZIF-8 nanopores
 -------------------------------
@@ -87,12 +87,12 @@ of the tutorial.
 
 .. |Zif-8-structure| raw:: html
 
-   <a href="../../../../../lammpstutorials-inputs/level3/water-adsorption-in-silica/Exercises/Zif-8/zif-8.data" target="_blank">structure</a>
+   <a href="https://raw.githubusercontent.com/lammpstutorials/lammpstutorials-inputs/refs/heads/main/tutorial6/Exercises/Zif-8/zif-8.data" target="_blank">structure</a>
 
 .. |Zif-8-parameters| raw:: html
 
-   <a href="../../../../../lammpstutorials-inputs/level3/water-adsorption-in-silica/Exercises/Zif-8/parm.lammps" target="_blank">parameters</a>
+   <a href="https://raw.githubusercontent.com/lammpstutorials/lammpstutorials-inputs/refs/heads/main/tutorial6/Exercises/Zif-8/parm.lammps" target="_blank">parameters</a>
 
 .. |water-template| raw:: html
 
-    <a href="../../../../../lammpstutorials-inputs/level3/water-adsorption-in-silica/Exercises/Zif-8/water.mol" target="_blank">water template</a>
+    <a href="https://raw.githubusercontent.com/lammpstutorials/lammpstutorials-inputs/refs/heads/main/tutorial6/Exercises/Zif-8/water.mol" target="_blank">water template</a>
